@@ -1,0 +1,8 @@
+Flask>=3.0.0
+flask-cors>=4.0.0
+pymongo>=4.6.0
+numpy>=1.24.0
+Pillow>=10.0.0
+tensorflow>=2.13.0
+Werkzeug>=3.0.0
+
